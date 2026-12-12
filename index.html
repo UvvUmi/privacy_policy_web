@@ -12,7 +12,7 @@
     <meta name="theme-color" content="#FCFFEE">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="./images/raskile-favicon-upscale400.png">
+    <link rel="icon" type="image/png" href="/images/raskile-favicon-upscale400.png">
 
     <!-- Language -->
     <meta http-equiv="content-language" content="lt">
@@ -21,13 +21,13 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Raskila – Privatumo politika">
     <meta property="og:description" content="Raskila programėlės privatumo politika.">
-    <meta property="og:image" content="./images/raskila_transparent_lt.png">
-    <meta property="og:url" content="https://uvvumi.github.io/privacy_policy_web/">
+    <meta property="og:image" content="">
+    <meta property="og:url" content="">
     <meta property="og:locale" content="lt_LT">
     <style>
         body 
         {
-            background-image: url("./images/auginimo-skatinimas-7.png");
+            background-image: url("/images/auginimo-skatinimas-7.png");
             background-color: #FCFFEE;
             backdrop-filter: blur(5px);
             background-size: cover;
@@ -139,10 +139,18 @@
             const properties = await response.json();
             return properties;
         }
-        let curLang = "lt-LT";
+        const params = new URLSearchParams(window.location.search);
+        const supportedLangs = ["lt-LT", "ru-RU", "en-US", "zh-CN"];
+        let curLang = 
+        (
+            supportedLangs.includes(params.get("lang")) 
+                ? params.get("lang") 
+                : localStorage.getItem("lang")
+        ) 
+                ?? "lt-LT";
         function setLang(locale) {
             curLang = locale;
-            console.log(curLang);
+            localStorage.setItem("lang", curLang);
         }
 
         let properties = await loadProps();
@@ -237,7 +245,7 @@
         document.addEventListener("change", ()=>{
             if(event.target.id === "languages")
             {
-                curLang = document.getElementById("languages").value;
+                setLang(document.getElementById("languages").value);
                 renderText();
             }
         });
