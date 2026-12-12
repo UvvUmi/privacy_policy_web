@@ -1,0 +1,180 @@
+{
+    "language":
+    {
+      "lt-LT": 
+      {
+        "lang": "Lietuvių",
+        "imgCode": "lt"
+      },
+      "ru-RU": 
+      {
+        "lang": "Русский",
+        "imgCode": "ru"
+      },
+      "en-US": 
+      {
+        "lang": "English",
+        "imgCode": "eng"
+      },
+      "zh-CN": 
+      {
+        "lang": "立陶宛语",
+        "imgCode": "cn"
+      }
+    },
+    "URL":
+    {
+      "raskilaEmail": "info@raskila.lt",
+      "raskilaWebsite": "https://raskila.lt"
+    },
+    "text":
+    {
+      "en-US": {
+        "title": "Privacy policy",
+        "langSelect": "Select language",
+        "ourWeb": "Our website",
+        "print": "Print"
+      },
+      "ru-RU": {
+        "title": "Политика конфиденциальности",
+        "langSelect": "Выберите язык",
+        "ourWeb": "Наш сайт",
+        "print": "Печатать"
+      },
+      "lt-LT": {
+        "title": "Privatumo politika",
+        "langSelect": "Pasirinkti kalbą",
+        "ourWeb": "Mūsų svetainė",
+        "print": "Spausdinti"
+      },
+      "zh-CN": {
+        "title": "隐私政策",
+        "langSelect": "Select language",
+        "ourWeb": "我们的网站",
+        "print": "打印"
+      }
+    },
+    "privacyPolicy": 
+    {
+      "en-US": {
+        "title": "PRIVACY POLICY",
+        "appName": "Raskila Skaičiuoklė",
+        "lastUpdated": "Last updated: December 11, 2026",
+        "section1Title": "1. INTRODUCTION",
+        "section1": "This Privacy Policy explains how UAB „Raskila“ handles information when you use the Raskila Skaičiuoklė mobile application (the \"App\"). We respect your privacy and aim to collect as little information as possible.",
+        "section2Title": "2. INFORMATION WE COLLECT",
+        "section2": "The App does not require you to create an account or register. We do not intentionally collect personal information such as your name, email address, telephone number, or location. All calculations are performed directly on your device. The information you enter and the results you receive are not sent to us or stored on our servers.",
+        "section3Title": "3. YOUR PREFERENCES",
+        "section3": "The App remembers your selected language so that it can use your preferred language when you open it again. This preference stays on your device and is not sent to us. You can remove it by clearing the App's data or uninstalling the App.",
+        "section4Title": "4. CALCULATIONS AND USER INPUTS",
+        "section4": "All calculations are performed directly on your device. We do not collect or maintain a history of your calculations, inputs, or results. Your calculation information is not transmitted to us.",
+        "section5Title": "5. EXTERNAL LINKS",
+        "section5": "The App may contain a link to an external online shop. If you choose to open this link, you will be taken to a third-party website using your device's browser. That website operates independently and has its own privacy policy and terms. We are not responsible for its content or privacy practices.",
+        "section6Title": "6. SHARING OF INFORMATION",
+        "section6": "We do not sell or share personal information collected through the App.",
+        "section7Title": "7. DATA RETENTION AND DELETION",
+        "section7": "We do not maintain user accounts or store your calculation history on our servers. Your selected language preference remains on your device until you clear the App's data or uninstall the App.",
+        "section8Title": "8. CHILDREN'S PRIVACY",
+        "section8": "The App does not require accounts or intentionally collect personal information from its users. It is not designed to collect personal information from children.",
+        "section9Title": "9. DATA SECURITY",
+        "section9": "We take reasonable steps to protect information handled by the App. We also encourage users to keep their devices secure and up to date.",
+        "section10Title": "10. CHANGES TO THIS PRIVACY POLICY",
+        "section10": "We may update this Privacy Policy from time to time. Any changes will be published on this page along with an updated revision date.",
+        "section11Title": "11. CONTACT US",
+        "section11": "If you have questions or concerns about this Privacy Policy or the App's privacy practices, please contact us:",
+        "company": "UAB „Raskila“",
+        "address": "Address: Jonelaičių g. 23, Sauginiai, Šiaulių r. sav., LT-80186, Lithuania",
+        "email": "Email: "
+      },
+      "ru-RU": {
+        "title": "ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ",
+        "appName": "Raskila Skaičiuoklė",
+        "lastUpdated": "Последнее обновление: 11 декабря 2026 г.",
+        "section1Title": "1. ВВЕДЕНИЕ",
+        "section1": "Настоящая Политика конфиденциальности объясняет, как UAB „Raskila“ обрабатывает информацию при использовании мобильного приложения Raskila Skaičiuoklė (далее — «Приложение»). Мы уважаем вашу конфиденциальность и стремимся собирать как можно меньше информации.",
+        "section2Title": "2. КАКУЮ ИНФОРМАЦИЮ МЫ СОБИРАЕМ",
+        "section2": "Для использования Приложения не требуется создавать учётную запись или регистрироваться. Мы намеренно не собираем персональные данные, такие как имя, адрес электронной почты, номер телефона или местоположение. Все расчёты выполняются непосредственно на вашем устройстве. Введённые вами данные и полученные результаты не передаются нам и не хранятся на наших серверах.",
+        "section3Title": "3. ВАШИ НАСТРОЙКИ",
+        "section3": "Приложение запоминает выбранный вами язык, чтобы использовать его при следующем запуске. Эта настройка хранится на вашем устройстве и не передаётся нам. Вы можете удалить её, очистив данные Приложения или удалив его.",
+        "section4Title": "4. РАСЧЁТЫ И ВВЕДЁННЫЕ ДАННЫЕ",
+        "section4": "Все расчёты выполняются непосредственно на вашем устройстве. Мы не собираем и не храним историю ваших расчётов, введённых данных или результатов. Информация о ваших расчётах нам не передаётся.",
+        "section5Title": "5. ВНЕШНИЕ ССЫЛКИ",
+        "section5": "Приложение может содержать ссылку на внешний интернет-магазин. Если вы решите перейти по этой ссылке, сайт откроется в браузере вашего устройства. Этот сайт работает независимо и имеет собственную политику конфиденциальности и условия использования. Мы не несём ответственности за его содержание и способы обработки информации.",
+        "section6Title": "6. ПЕРЕДАЧА ИНФОРМАЦИИ",
+        "section6": "Мы не продаём и не передаём третьим лицам персональные данные, собираемые через Приложение.",
+        "section7Title": "7. ХРАНЕНИЕ И УДАЛЕНИЕ ДАННЫХ",
+        "section7": "Мы не создаём пользовательские учётные записи и не храним историю ваших расчётов на наших серверах. Выбранный язык сохраняется на вашем устройстве до тех пор, пока вы не очистите данные Приложения или не удалите его.",
+        "section8Title": "8. КОНФИДЕНЦИАЛЬНОСТЬ ДЕТЕЙ",
+        "section8": "Приложение не требует создания учётных записей и намеренно не собирает персональные данные пользователей. Оно не предназначено для сбора персональных данных детей.",
+        "section9Title": "9. БЕЗОПАСНОСТЬ ДАННЫХ",
+        "section9": "Мы принимаем разумные меры для защиты информации, обрабатываемой Приложением. Также рекомендуем пользователям обеспечивать безопасность своих устройств и своевременно устанавливать обновления.",
+        "section10Title": "10. ИЗМЕНЕНИЯ ПОЛИТИКИ КОНФИДЕНЦИАЛЬНОСТИ",
+        "section10": "Время от времени мы можем обновлять настоящую Политику конфиденциальности. Все изменения будут опубликованы на этой странице с указанием новой даты обновления.",
+        "section11Title": "11. КОНТАКТЫ",
+        "section11": "Если у вас есть вопросы или замечания относительно настоящей Политики конфиденциальности или обработки информации Приложением, свяжитесь с нами:",
+        "company": "UAB „Raskila“",
+        "address": "Адрес: ул. Йонелайчю, 23, Саугиняй, Шяуляйский район, Литва, LT-80186",
+        "email": "Электронная почта: "
+      },
+      "lt-LT": {
+        "title": "PRIVATUMO POLITIKA",
+        "appName": "Raskila Skaičiuoklė",
+        "lastUpdated": "Paskutinį kartą atnaujinta: 2026 m. gruodžio 11 d.",
+        "section1Title": "1. ĮŽANGA",
+        "section1": "Šioje privatumo politikoje paaiškinama, kaip UAB „Raskila“ tvarko informaciją, kai naudojatės mobiliąja programėle „Raskila Skaičiuoklė“ (toliau – Programėlė). Gerbiame jūsų privatumą ir siekiame rinkti kuo mažiau informacijos.",
+        "section2Title": "2. KOKIUS DUOMENIS RENKAME",
+        "section2": "Norint naudotis Programėle, nereikia kurti paskyros ar registruotis. Mes sąmoningai nerenkame asmens duomenų, tokių kaip vardas, el. pašto adresas, telefono numeris ar buvimo vieta. Visi skaičiavimai atliekami tiesiogiai jūsų įrenginyje. Jūsų įvedami duomenys ir gaunami rezultatai mums nėra siunčiami ir mūsų serveriuose nėra saugomi.",
+        "section3Title": "3. JŪSŲ NUSTATYMAI",
+        "section3": "Programėlė įsimena jūsų pasirinktą kalbą, kad kitą kartą ją atidarius būtų naudojama ta pati kalba. Šis pasirinkimas išsaugomas jūsų įrenginyje ir mums nėra perduodamas. Jį galite pašalinti išvalę Programėlės duomenis arba ištrynę Programėlę.",
+        "section4Title": "4. SKAIČIAVIMAI IR ĮVEDAMI DUOMENYS",
+        "section4": "Visi skaičiavimai atliekami tiesiogiai jūsų įrenginyje. Mes nerenkame ir nekaupiame jūsų skaičiavimų, įvestų duomenų ar rezultatų istorijos. Informacija apie jūsų skaičiavimus mums nėra perduodama.",
+        "section5Title": "5. IŠORINĖS NUORODOS",
+        "section5": "Programėlėje gali būti pateikta nuoroda į išorinę internetinę parduotuvę. Jei nuspręsite ją atidaryti, jūsų įrenginio naršyklėje bus atvertas trečiosios šalies tinklalapis. Šis tinklalapis veikia nepriklausomai ir turi savo privatumo politiką bei naudojimo sąlygas. Mes neatsakome už jo turinį ar privatumo praktiką.",
+        "section6Title": "6. INFORMACIJOS BENDRINIMAS",
+        "section6": "Mes neparduodame ir neperduodame tretiesiems asmenims per Programėlę surinktų asmens duomenų.",
+        "section7Title": "7. DUOMENŲ SAUGOJIMAS IR IŠTRYNIMAS",
+        "section7": "Mes nekuriame naudotojų paskyrų ir savo serveriuose nesaugome jūsų skaičiavimų istorijos. Jūsų pasirinkta kalba išsaugoma įrenginyje tol, kol neišvalote Programėlės duomenų arba neištrinate pačios Programėlės.",
+        "section8Title": "8. VAIKŲ PRIVATUMAS",
+        "section8": "Programėlėje nereikia kurti paskyros ir mes sąmoningai nerenkame naudotojų asmens duomenų. Programėlė nėra skirta vaikų asmens duomenims rinkti.",
+        "section9Title": "9. DUOMENŲ SAUGUMAS",
+        "section9": "Imamės pagrįstų priemonių Programėlėje tvarkomai informacijai apsaugoti. Taip pat rekomenduojame naudotojams rūpintis savo įrenginių saugumu ir laiku juos atnaujinti.",
+        "section10Title": "10. PRIVATUMO POLITIKOS PAKEITIMAI",
+        "section10": "Kartais galime atnaujinti šią privatumo politiką. Visi pakeitimai bus paskelbti šiame puslapyje, nurodant atnaujintą datą.",
+        "section11Title": "11. SUSISIEKITE SU MUMIS",
+        "section11": "Jei turite klausimų ar pastabų dėl šios privatumo politikos arba Programėlės privatumo praktikos, susisiekite su mumis:",
+        "company": "UAB „Raskila“",
+        "address": "Adresas: Jonelaičių g. 23, Sauginiai, Šiaulių r. sav., LT-80186, Lietuva",
+        "email": "El. paštas: "
+      },
+      "zh-CN": {
+        "title": "隐私政策",
+        "appName": "Raskila Skaičiuoklė",
+        "lastUpdated": "最后更新日期：2026年12月11日",
+        "section1Title": "1. 引言",
+        "section1": "本隐私政策说明 UAB „Raskila“ 在您使用 Raskila Skaičiuoklė 移动应用程序（以下简称“本应用”）时如何处理相关信息。我们尊重您的隐私，并尽可能减少信息收集。",
+        "section2Title": "2. 我们收集的信息",
+        "section2": "使用本应用无需创建账户或注册。我们不会主动收集您的姓名、电子邮件地址、电话号码或位置信息等个人信息。所有计算均直接在您的设备上完成。您输入的信息和计算结果不会发送给我们，也不会存储在我们的服务器上。",
+        "section3Title": "3. 您的偏好设置",
+        "section3": "本应用会记住您选择的语言，以便您下次打开应用时继续使用该语言。此偏好设置仅保存在您的设备上，不会发送给我们。您可以通过清除应用数据或卸载应用来删除此设置。",
+        "section4Title": "4. 计算和用户输入",
+        "section4": "所有计算均直接在您的设备上完成。我们不会收集或保存您的计算记录、输入内容或计算结果。有关您计算的信息不会传输给我们。",
+        "section5Title": "5. 外部链接",
+        "section5": "本应用可能包含指向外部网上商店的链接。如果您选择打开该链接，您的设备浏览器将访问第三方网站。该网站独立运营，并拥有自己的隐私政策和使用条款。我们不对该网站的内容或隐私处理方式负责。",
+        "section6Title": "6. 信息共享",
+        "section6": "我们不会出售或向第三方共享通过本应用收集的个人信息。",
+        "section7Title": "7. 数据保存与删除",
+        "section7": "我们不会创建用户账户，也不会在我们的服务器上保存您的计算记录。您选择的语言会保留在您的设备上，直到您清除应用数据或卸载本应用。",
+        "section8Title": "8. 儿童隐私",
+        "section8": "本应用无需创建账户，我们也不会主动收集用户的个人信息。本应用并非用于收集儿童的个人信息。",
+        "section9Title": "9. 数据安全",
+        "section9": "我们采取合理措施保护本应用处理的信息。我们也建议用户妥善保护自己的设备并及时安装更新。",
+        "section10Title": "10. 隐私政策的变更",
+        "section10": "我们可能会不时更新本隐私政策。任何变更都会发布在本页面，并注明更新日期。",
+        "section11Title": "11. 联系我们",
+        "section11": "如果您对本隐私政策或本应用的隐私处理方式有任何疑问或意见，请通过以下方式联系我们：",
+        "company": "UAB „Raskila“",
+        "address": "地址：Jonelaičių g. 23, Sauginiai, Šiaulių r. sav., LT-80186, 立陶宛",
+        "email": "电子邮件："
+      }
+    }
+}
